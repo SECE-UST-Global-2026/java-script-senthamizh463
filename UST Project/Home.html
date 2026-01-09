@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Project Allocation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Project Allocation System</h1>
+
+        <form id="projectForm">
+            <label>Student Name</label>
+            <input type="text" id="name">
+
+            <label>Register Number</label>
+            <input type="text" id="regNo">
+
+            <label>Department</label>
+            <input type="text" id="dept">
+
+            <label>Project Preference</label>
+            <select id="project">
+                <option value="">Select Project</option>
+                <option>Web Development</option>
+                <option>Machine Learning</option>
+                <option>Data Science</option>
+                <option>Mobile App Development</option>
+            </select>
+
+            <label>Project Title</label>
+            <input type="text" id="title">
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div id="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
